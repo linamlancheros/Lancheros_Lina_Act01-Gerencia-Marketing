@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Stanley | Termo IceFlow 40 oz en WebAR</title>
+
+<script
+type="module"
+src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.1.0/model-viewer.min.js">
+</script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+<style>
+
+:root{
+
+--color-principal:#0F3D2E;
+--color-secundario:#FFFFFF;
+--color-gris:#F5F5F5;
+--color-promocion:#E63946;
+
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+font-family:Arial, Helvetica, sans-serif;
+background:var(--color-secundario);
+color:var(--color-principal);
+line-height:1.6;
+
+}
+
+header{
+
+background:var(--color-principal);
+color:white;
+padding:25px;
+text-align:center;
+
+}
+
+header h1{
+
+font-size:2.3rem;
+letter-spacing:3px;
+
+}
+
+header p{
+
+margin-top:10px;
+font-size:1.1rem;
+
+}
+
+main{
+
+width:min(1100px,92%);
+margin:35px auto;
+
+}
+
+.producto{
+
+display:grid;
+grid-template-columns:1.1fr .9fr;
+gap:35px;
+align-items:center;
+
+}
+
+.visor{
+
+background:var(--color-gris);
+border-radius:18px;
+overflow:hidden;
+min-height:500px;
+
+}
+
+model-viewer{
+
+width:100%;
+height:500px;
+background:var(--color-gris);
+
+}
+
+.ar-button{
+
+position:absolute;
+left:50%;
+bottom:20px;
+transform:translateX(-50%);
+background:#0F3D2E;
+color:white;
+border:none;
+padding:15px 30px;
+border-radius:30px;
+font-size:1rem;
+font-weight:bold;
+cursor:pointer;
+
+}
+
+.informacion h2{
+
+font-size:2.3rem;
+margin-bottom:15px;
+
+}
+
+.descripcion{
+
+font-size:1.05rem;
+margin-bottom:20px;
+
+}
+
+.beneficios{
+
+padding-left:22px;
+margin:20px 0;
+
+}
+
+.beneficios li{
+
+margin-bottom:8px;
+
+}
+
+.promocion{
+
+background:#F8F8F8;
+border-left:6px solid var(--color-promocion);
+padding:18px;
+margin:25px 0;
+border-radius:8px;
+
+}
+
+.precio-anterior{
+
+text-decoration:line-through;
+color:#777;
+font-size:1.1rem;
+
+}
+
+.precio-actual{
+
+font-size:2rem;
+font-weight:bold;
+color:var(--color-promocion);
+margin:10px 0 20px;
+
+}
+
+.cta{
+
+display:inline-block;
+background:#0F3D2E;
+color:white;
+padding:16px 30px;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+transition:.3s;
+
+}
+
+.cta:hover{
+
+opacity:.85;
+
+}
+
+.qr-section{
+
+margin-top:45px;
+padding:30px;
+background:var(--color-gris);
+border-radius:18px;
+text-align:center;
+
+}
+
+#qrCode{
+
+display:flex;
+justify-content:center;
+margin-top:20px;
+
+}
+
+footer{
+
+margin-top:40px;
+padding:25px;
+background:#0F3D2E;
+color:white;
+text-align:center;
+
+}
+
+@media(max-width:800px){
+
+.producto{
+
+grid-template-columns:1fr;
+
+}
+
+model-viewer{
+
+height:400px;
+
+}
+
+.visor{
+
+min-height:400px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>STANLEY</h1>
+
+<p>La mejor experiencia para mantener tus bebidas frías o calientes durante horas.</p>
+
+</header>
+<main>
+
+<section class="producto">
+
+<div class="visor">
+
+<model-viewer
+src="modelo.glb"
+alt="Modelo tridimensional del termo Stanley IceFlow"
+ar
+ar-modes="webxr scene-viewer quick-look"
+ar-placement="floor"
+ar-scale="auto"
+camera-controls
+auto-rotate
+shadow-intensity="1.2"
+exposure="1"
+touch-action="pan-y">
+
+<button class="ar-button" slot="ar-button">
+Ver en mi espacio
+</button>
+
+</model-viewer>
+
+</div>
+
+<div class="informacion">
+
+<h2>Termo Stanley IceFlow Flip Straw 40 oz</h2>
+
+<p class="descripcion">
+
+Descubre el nuevo termo Stanley IceFlow diseñado para acompañarte en cualquier momento del día.
+Su aislamiento térmico mantiene tus bebidas frías durante horas y su diseño resistente lo convierte
+en el compañero ideal para la universidad, la oficina, el gimnasio o tus aventuras al aire libre.
+
+</p>
+
+<ul class="beneficios">
+
+<li>🧊 Conserva bebidas frías por largas horas.</li>
+
+<li>🔥 Mantiene bebidas calientes durante horas.</li>
+
+<li>💪 Fabricado en acero inoxidable de alta resistencia.</li>
+
+<li>🌎 Reduce el uso de botellas plásticas desechables.</li>
+
+<li>🥤 Tapa Flip Straw práctica y resistente a derrames.</li>
+
+</ul>
+
+<div class="promocion">
+
+<h3>🔥 Promoción Especial</h3>
+
+<p>
+
+Miles de personas ya utilizan Stanley para mantenerse hidratadas durante todo el día.
+No esperes al próximo viaje, entrenamiento o día de calor para descubrir por qué es uno
+de los termos más populares.
+
+<b>¡Promoción por tiempo limitado!</b>
+
+</p>
+
+</div>
+
+<p class="precio-anterior">
+Antes: US$69.99
+</p>
+
+<p class="precio-actual">
+Oferta Especial
+</p>
+
+<a
+class="cta"
+href="https://www.amazon.com/-/es/STANLEY-Flowstate-transporte-inoxidable-portavasos/dp/B0GND6XF44/"
+target="_blank"
+rel="noopener noreferrer">
+
+Comprar ahora
+
+</a>
+
+</div>
+
+</section>
+
+<section class="qr-section">
+
+<h2>Explora el termo Stanley en Realidad Aumentada</h2>
+
+<p>
+
+Escanea el código QR desde tu celular para visualizar el producto en tu espacio mediante Realidad Aumentada.
+
+</p>
+
+<div id="qrCode"></div>
+
+</section>
+
+</main>
+
+<footer>
+
+<p>
+
+© 2026 Stanley · Experiencia Comercial WebAR
+
+</p>
+
+</footer>
+
+<script>
+
+new QRCode(document.getElementById("qrCode"),{
+
+text:window.location.href,
+
+width:180,
+
+height:180,
+
+correctLevel:QRCode.CorrectLevel.H
+
+});
+
+</script>
+
+</body>
+</html>
